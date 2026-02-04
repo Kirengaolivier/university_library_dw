@@ -1,0 +1,6 @@
+[INFO] ETL job started
+[WARNING] Invalid date format detected in booking_date (row 47)
+[INFO] Missing StudentID replaced with 'Unknown'
+[WARNING] Duplicate transaction removed (TransactionID: 1003)
+[INFO] DownloadCount cleaned and converted to integer
+[INFO] ETL job completed successfully
